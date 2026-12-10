@@ -1,0 +1,28 @@
+name: Calendário isométrico
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-isocalendar.svg
+          # Token pessoal só para leitura dos dados públicos do perfil
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          # Branch separada para o bot não entrar no histórico da main
+          committer_branch: output
+          committer_message: "Métricas: atualiza calendário isométrico"
+          base: ""
+          config_timezone: America/Manaus
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
