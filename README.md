@@ -31,7 +31,7 @@
 nome: João Pedro Garcia
 cargo: Desenvolvedor Full Stack Júnior
 local: Manaus, AM
-formacao: Tecnólogo em Análise e Desenvolvimento de Sistemas (Senac AM, dez/2026)
+formacao: Análise e Desenvolvimento de Sistemas
 modalidade: remoto, híbrido ou presencial
 idiomas: português (nativo), inglês (intermediário)
 certificacao: Fundamentos do DevOps (Microsoft Learn)
